@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    font-family: "Poppins";
+    transition: 2s all;
+    
+}
+
+body {
+overflow-x: hidden;
+}
+
+
+
+
+
+nav {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    height: 130px;
+    position: relative;
+    width: 2050px;
+    left: -10px;
+    top: -10px;
+    z-index: 100;
+    box-shadow: 0px 0px 10px #d4d3d3;
+
+
+
+}
+
+#navigationcontainer {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100%;
+    left: 90px;
+
+
+}
+
+nav img {
+    position: relative;
+    height: 80px;
+    left: -300px;
+    top: 0px;
+    scale: 5.7;
+    object-fit: fill;
+    z-index: 1;
+
+}
+
+nav button,
+nav h1 {
+    margin-left: 50px;
+    font-size: 1.8em;
+    position: relative;
+    left: -10px;
+    cursor: pointer;
+}
+
+
+nav button {
+    height: 80px;
+    width: 150px;
+    background-color: transparent;
+    cursor: pointer;
+    border-style: none;
+    transition: 1s all;
+    border-radius: 20px;
+    position: relative;
+    left: 70px;
+    z-index: 2;
+}
+
+nav button:hover {
+    
+    background-color: white;
+    color: black;
+}
+
+#active {
+    background-color: black;
+    color: white;
+}
+
+#Log-In {
+    border-style: solid;
+    position: relative;
+    left: 400px;
+    top: 10px;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider .slide {
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+    display: none;
+
+}
+
+.slide.displaySlide {
+    display: block;
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+
+#section1
+{
+   
+    width: 102%;
+    height: 150px;
+    position: relative;
+    left: -8px;
+    display: flex;
+    align-items: center;
+    background-color: #EEEEF1
+}
+
+#section1 h1
+{
+    font-size: 2em;
+    margin-left: 180px;
+    font-weight: lighter;
+    position: relative;
+ 
+}
+
+.buttoncontainer
+{
+   
+    width: 50%;
+    height: 80px;
+    margin-left: 30px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button
+{
+    background-color: transparent;
+    color:black;
+    width: 200px;
+    height: 100%;
+    margin-left: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    border-style: none;
+    font-size: 1.1em;
+}
+.categorybutton:hover
+{
+    background-color: rgba(60, 42, 37);
+color: white;
+}
+
+.Navigate
+{
+    border-style: solid;
+    scale: 0.7;
+    font-size: 1.2em;
+}
+#section2
+{
+   
+    position: relative;
+    width: 100%;
+    height: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("Image/bg20.png");
+    background-size: cover;
+    background-position: center;
+   
+}
+#productcontainer
+{
+    
+    width: 80%;
+    height: 95%;
+  
+    position: relative;
+    left: 50px;
+}
+.Itemcontainer
+{
+
+    width: 100%;
+    height: 43%;
+    margin-top: 40px;
+    display: flex;
+    position: relative;
+    left: 20px;
+}
+.Items
+{
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    width: 280px;
+    height: 100%;
+    position: relative;
+    margin-left: 20px;
+    left: 160px;
+   
+}
+.Itemimgcontainer
+{
+
+    width: 100%;
+    height: 70%;
+    position: relative;
+    
+ 
+   
+}
+
+.Itemimgcontainer img
+{
+    position: relative;
+    height: 300px;
+    top: -30px;
+    left: -135px;
+    object-fit: cover;
+    
+}
+.Descriptioncontainer
+{
+    position: relative;
+  
+    width: 100%;
+    height: 95px;
+}
+
+.Descriptioncontainer p
+{
+    margin-left: 20px;
+}
+.Descriptioncontainer button
+{
+    border-style: solid;
+    width:100px;
+    height: 70px;
+    border-radius: 0px;
+    scale: 0.6;
+    position: absolute;
+    top: -20px;
+    left: 124px;
+  
+    color: black;
+}
+#paginationcontainer
+{
+    position: relative;
+    left: 490px;
+    top: 10px;
+}
+
+#section3
+{
+  
+    height: 100px;
+    width: 100%;
+}
+.paginationbutton
+{
+    width: 150px;
+    height: 50px;
+    border-style: none;
+}
+
+
+.categorybutton.active, 
+.Navigate.active, 
+.paginationbutton.active {
+    background-color: rgba(60, 42, 37);
+    color: white;
+}
+
+#imgcontainer
+{
+   
+    position: relative;
+    height: 110px;
+    width: 110px;
+    left: 440px;
+    border-radius: 100%;
+    border-style: solid;
+    scale: 0.7;
+    overflow: hidden;
+    z-index: -1;
+
+}
+#imgprofile
+{
+    position: absolute;
+    left: 46px;
+    top: 46px;
+    height: 25px;
+    cursor: pointer; 
+    object-fit: cover;
+}
+#imgminicontainer
+{
+    position: absolute  ;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    height: 300px;
+    width: 310px;
+    top: 130px;
+    left: 2050px;
+    border-radius: 10px;
+    background-color: white;
+    
+}
+
+.Itemscontainer
+{
+   
+    width: 100%;
+    height: 80px;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    scale: 0.9;
+
+
+    
+}
+.Itemscontainer button{
+    border-style: none;
+    position: absolute;
+    left: -50px;
+    width: 100%;
+    height: 100%;
+    font-size: 1.2em;
+    font-weight: bolder;
+    
+}
+.buttons:hover
+{
+    background-color: black;
+    color: white;
+}
+
+.Itemscontainer img
+{
+    height: 10px;
+    position: relative;
+    left: -30px;
+   
+}
+.Itemscontainer button:hover{
+  background-color:#2A1E1B;
+}
+#img2
+{
+    position: relative;
+    margin-left: -70px;
+}
+
+
+
+
+
+
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

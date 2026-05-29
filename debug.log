@@ -1,0 +1,6 @@
+Array
+(
+    [order_ids] => ["36"]
+    [status] => processing
+)
+Error: SQLSTATE[HY000] [1045] Access denied for user 'username'@'localhost' (using password: YES)

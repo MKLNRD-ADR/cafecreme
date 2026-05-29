@@ -1,0 +1,247 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary);
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; 
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; 
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav .logo-image img {
+    width: 50px;
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; 
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 18px; 
+    font-weight: 500;
+    text-align: center;
+}
+
+
+.menu-items {
+    margin-top: 50px;
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; 
+    text-decoration: none;
+    gap: 20px; 
+    padding: 10px 0; 
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; 
+    padding-left: 15px; 
+}
+.dashboard {
+    margin-left: 260px;
+    padding: 30px; 
+}
+
+.profile-info-container {
+    padding: 30px; 
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+
+.product-container {
+    display: flex;
+    gap: 30px; 
+}
+
+.product-image-container {
+    flex: 1; 
+    text-align: center;
+}
+
+.product-image-container input {
+    width: 80%; 
+    border: 1px solid var(--font-color-primary);
+    padding: 10px;
+    background-color: var(--background-color-secondary);
+    margin-bottom: 20px;
+}
+
+.image-preview-container {
+    margin-top: 10px;
+    width: 100%;
+    height: 300px; 
+    border: 1px solid var(--font-color-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    border-radius: 10%;
+}
+
+.image-preview {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: none; 
+    
+}
+
+
+.image-preview-container img {
+    display: block;
+}
+
+
+.product-details {
+    flex: 2; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    justify-content: center;
+}
+
+.product-details input,select {
+    padding: 10px;
+    border: 1px solid var(--font-color-primary);
+    background-color: var(--background-color-secondary);
+}
+
+
+button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 0.875rem;
+    outline: none;
+    border: none;
+    margin-top: 1rem;
+    background-color: var(--background-color-secondary);
+    cursor: pointer;
+    border: 1px solid var(--font-color-primary);
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+  }
+
+  .product-container {
+    display: flex;
+    gap: 30px; 
+    flex-wrap: wrap; 
+}
+
+.product-details .form-row {
+    display: flex;
+    justify-content: space-between; 
+    gap: 20px; 
+}
+
+.form-group {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+}
+
+.upload-button {
+    margin-top: 20px;
+    display: inline-block;
+    width: 300px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.upload-button:hover {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-button-container {
+    width: 100px;
+    margin-top: 40px;
+}
+.radiobutton {
+    margin-top: 10px;
+}
+.radiobutton input {
+    margin-left: 40px;
+}

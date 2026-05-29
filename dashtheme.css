@@ -1,0 +1,213 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary); 
+}
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; /* Slightly wider */
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; /* Increased padding */
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Larger gap */
+}
+
+nav .logo-image img {
+    width: 50px; /* Larger logo */
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px; /* Larger font size */
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+/* Profile Section in Sidebar */
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; /* Larger profile image */
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 18px; /* Larger font size */
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Navigation Menu Styling */
+.menu-items {
+    margin-top: 50px; /* Increased margin */
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; /* Larger height */
+    text-decoration: none;
+    gap: 20px; /* Increased gap */
+    padding: 10px 0; /* More padding */
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; /* More rounded corners */
+    padding-left: 15px; /* Larger padding */
+}
+.dashboard {
+    margin-left: 260px; /* Adjusted margin for wider sidebar */
+    padding: 30px; /* Increased padding */
+}
+
+/* Profile Information Section */
+.profile-info-container {
+    padding: 30px; /* Increased padding */
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px; /* Larger title */
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+input[type="color"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+input[type="color"]:hover {
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+input[type="color"]:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+label {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    display: block;
+    color: var(--font-color-primary);
+}
+
+form input[type="color"] {
+    margin-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 0.875rem;
+    outline: none;
+    border: none;
+    margin-top: 1rem;
+    background-color: var(--background-color-secondary);
+    cursor: pointer;
+    border: 1px solid var(--font-color-primary);
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+
+
+/* Slideshow Table Design */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden; /* For rounded corners */
+}
+
+table th, table td {
+    padding: 12px 15px;
+    font-size: 1rem;
+    color: var(--font-color-primary);
+    text-align: center;
+}
+
+table th {
+    background-color: var(--background-color-primary);
+    color: var(--font-color-primary);
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: var(--background-color-secondary);
+}
+
+
+
+table td img {
+    width: 800px; /* Smaller image width */
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+
+

@@ -1,0 +1,300 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary); /* Set primary font color globally */
+}
+
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+/* Sidebar Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; /* Slightly wider */
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; /* Increased padding */
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Larger gap */
+}
+
+nav .logo-image img {
+    width: 50px; /* Larger logo */
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px; /* Larger font size */
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+/* Profile Section in Sidebar */
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; /* Larger profile image */
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 18px; /* Larger font size */
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Navigation Menu Styling */
+.menu-items {
+    margin-top: 50px; /* Increased margin */
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; /* Larger height */
+    text-decoration: none;
+    gap: 20px; /* Increased gap */
+    padding: 10px 0; /* More padding */
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; /* More rounded corners */
+    padding-left: 15px; /* Larger padding */
+}
+
+.dashboard {
+    margin-left: 260px;
+    padding: 30px; 
+    padding-right: 65px;
+}
+
+/* Profile Information Section */
+.profile-info-container {
+    padding: 12px 0 30px 30px; 
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px; /* Larger title */
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+
+.profile-info-row {
+    display: flex;
+    align-items: center;
+    gap: 25px; 
+    margin-bottom: 25px;
+}
+
+.profile-info-row .profile-image {
+    width: 170px; /* Larger profile image in dashboard */
+    height: 170px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-info-row .profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info-row .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-info-row .profile-details .profile-name {
+    font-size: 20px; /* Larger font size */
+    font-weight: bold;
+}
+
+.profile-info-row .profile-details .profile-role {
+    font-size: 16px; /* Larger font size */
+}
+
+/* Form Group Styling */
+.profile-info-form .form-group {
+    margin-bottom: 20px;
+}
+
+/* Label Styling */
+.profile-info-form label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--font-color-primary);
+    font-weight: 600;
+}
+label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--font-color-primary);
+    font-weight: 600;
+}
+
+/* Input Field Styling */
+.profile-info-form input {
+    width: 100%;
+    border: 1px solid var(--font-color-primary);
+    background-color: var(--background-color-secondary);
+    padding: 14.5px;
+    outline: none;
+    border-radius: 5px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    font-size: 15px;
+}
+input {
+    width: 100%;
+    border: 1px solid var(--font-color-primary);
+    background-color: var(--background-color-secondary);
+    padding: 14.5px;
+    outline: none;
+    border-radius: 5px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.profile-info-form input:focus {
+    box-shadow: 0 0 16px 1px #00000033;
+}
+
+
+/* Styling for Save Changes Button */
+.save-button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--background-color-secondary);
+    color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.save-button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+.save-button:focus {
+    outline: none;
+    box-shadow: 0 0 5px var(--background-color-primary);
+}
+.profile-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.changepass {
+    text-decoration: none;
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--font-color-primary);
+    padding: 20px;
+}
+
+
+
+
+.profile-image-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-image-container img {
+    border-radius: 50%;
+    width: 150px; /* Set a fixed size for the profile image */
+    height: 150px; /* Set a fixed size for the profile image */
+}
+
+.image-upload-btn {
+    position: absolute;
+    bottom: 0px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    background-color: var(--background-color-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--font-color-primary);
+    border: 2px solid var(--font-color-primary);
+    transition: background-color 0.3s;
+}
+
+.image-upload-btn:hover {
+    background-color: var(--background-color-secondary);
+}
+
+.image-upload-btn i {
+    font-size: 22px; /* Adjust the size of the camera icon */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 7px;
+}
+
+#image {
+    display: none; /* Hide the default file input */
+}
+.backs {
+    text-decoration: none;
+    background-color: var(--background-color-secondary);
+    margin-top: 200px;
+}

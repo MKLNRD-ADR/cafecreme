@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background-color-primary);
+    color: var(--font-color-primary);
+    margin: 0;
+    height: 100vh;
+}
+* {
+    text-decoration: none;
+    list-style: none;
+}
+
+.navbar {
+    width: 100%;
+    padding: 10px 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--background-color-secondary);
+}
+
+.navbar__logo {
+    width: 80px;
+}
+
+.navbar__logo img {
+    width: 100%;
+}
+
+.navbar__btn ul {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar__btn ul li a {
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: var(--font-color-primary);
+    text-decoration: none;
+}
+
+.navbar__btn ul li a:hover {
+    color: rgb(139, 133, 133);
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-icon {
+    font-size: 30px;
+    color: #391E10;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.cart-icon:hover {
+  color: rgb(139, 133, 133);
+}
+.cart-icon {
+    position: relative;
+  }
+  
+  .cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 18px;
+  }
+
+.user img {
+    width: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.drop-down.open-menu {
+    max-height: 500px;
+}
+
+.drop-menu {
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+.useraccount {
+    display: flex;
+    align-items: center;
+}
+
+.drop-down {
+    position: absolute;
+    top: 100%;
+    right: 1%;
+    width: 390px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.5s;
+}
+.useraccount h3 {
+    font-weight: 50px;
+}
+
+.user {
+    width: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.drop-menu-link {
+    display: flex;
+    align-items: center;
+    color: var(--font-color-primary);
+    margin: 17px 0;
+}
+
+.drop-menu-link p {
+    width: 100%;
+}
+
+.drop-menu-link img {
+    width: 40px;
+    background-color: var(--background-color-secondary);
+    border-radius: 50%;
+    padding: 8px;
+    margin-right: 15px;
+}
+
+.drop-menu-link span {
+    font-size: 22px;
+    transition: transform 0.5s;
+}
+
+.drop-menu-link:hover span {
+    transform: translate(5px);
+}
+
+.drop-menu-link:hover p {
+    font-weight: 600;
+}
+
+
+
+
+.drop-down.open-menu {
+    max-height: 400px;
+}
+
+.drop-menu {
+    background-color: var(--background-color-secondary);
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.useraccount {
+    display: flex;
+    align-items: center;
+}
+
+.useraccount h3 {
+    font-weight: 200;
+}
+
+.user {
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.drop-menu hr {
+    border: 0;
+    height: 1px;
+    width: 100%;
+    background: var(--font-color-primary);
+    margin: 15px 0 10px;
+}
+
+.drop-menu-link {
+    display: flex;
+    align-items: center;
+    color: var(--font-color-primary);
+    margin: 17px 0;
+    text-decoration: none;
+}
+
+.drop-menu-link p {
+    width: 100%;
+}
+
+.drop-menu-link i {
+    font-size: 24px;
+    margin-right: 15px;
+    color: var(--font-color-primary);
+}
+
+.drop-menu-link span {
+    font-size: 22px;
+    transition: transform 0.5s;
+}
+
+.drop-menu-link:hover span {
+    transform: translate(5px);
+}
+
+.drop-menu-link:hover p {
+    font-weight: 600;
+}
+
+/* Container for content */
+.content-container {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    margin: 150px 250px;
+    background-color: var(--background-color-secondary);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* Title and buttons section */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Left side for the title */
+.left-content {
+    flex: 1;
+}
+
+/* Right side for buttons and date filter */
+.right-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    flex: 1;
+}
+
+/* Button container aligned to the right */
+.button-container {
+    display: flex;
+    justify-content: flex-end; /* Aligns buttons to the right */
+    gap: 10px; /* Adds space between the buttons */
+    margin-bottom: 20px;
+}
+
+/* Style for each button */
+.btn {
+    padding: 0.75rem;
+    font-size: 0.875rem;
+    outline: none;
+    border: none;
+    margin-top: 1rem;
+    background-color: var(--background-color-secondary);
+    cursor: pointer;
+    border: 1px solid var(--font-color-primary);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+.canceled-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.filter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filter-container input[type="date"] {
+    padding: 10px;
+    border: 1px solid var(--font-color-primary);
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: var(--background-color-secondary);
+}
+
+.filter-container button {
+    margin-bottom: 15px;
+}
+.orders-list {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: var(--background-color-secondary);
+    border-radius: 10px;
+    flex-grow: 1; /* Allow this section to grow within the content container */
+    overflow-y: auto; /* Makes the orders section scrollable if there are too many items */
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid var(--font-color-primary);
+}
+
+.order-image img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+.order-details {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 10px; /* Space between the lines */
+}
+
+.order-details p {
+    margin-bottom: 5px; /* Adds space between each line of info */
+}
+
+.quantity, .price {
+    font-size: 1rem;
+    color: var(--font-color-primary);
+}
+
+.price {
+    font-weight: bold;
+}
+
+.order {
+    display: flex;
+}

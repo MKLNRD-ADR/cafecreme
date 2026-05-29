@@ -1,0 +1,303 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary); /* Set primary font color globally */
+}
+
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+/* Sidebar Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; /* Slightly wider */
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; /* Increased padding */
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Larger gap */
+}
+
+nav .logo-image img {
+    width: 50px; /* Larger logo */
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px; /* Larger font size */
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+/* Profile Section in Sidebar */
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; /* Larger profile image */
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 18px; /* Larger font size */
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Navigation Menu Styling */
+.menu-items {
+    margin-top: 50px; /* Increased margin */
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; /* Larger height */
+    text-decoration: none;
+    gap: 20px; /* Increased gap */
+    padding: 10px 0; /* More padding */
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; /* More rounded corners */
+    padding-left: 15px; /* Larger padding */
+}
+
+.dashboard {
+    margin-left: 260px;
+    padding: 30px; 
+    padding-right: 65px;
+}
+
+/* Profile Information Section */
+.profile-info-container {
+    padding: 12px 0 30px 30px; 
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px; /* Larger title */
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+
+.status-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.status-buttons button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+.filter-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.filter-section label {
+    font-size: 14px;
+}
+
+.filter-section input {
+    border: 1px solid var(--font-color-primary);
+    padding: 5px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    background-color: var(--background-color-secondary);
+}
+
+.filter-section button {
+    padding: 6px 12px;
+    font-size: 14px;
+    background-color: var(--background-color-secondary);
+    color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.filter-section button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+.forstatus button {
+    padding: 8px 16px;
+    border: 1px solid var(--font-color-primary);
+    border-radius: 5px;
+    background-color: var(--background-color-secondary);
+    color: var(--font-color-primary);
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+.forstatus button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+.order-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.order-info div {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.order-info .left {
+    width: 60%;
+}
+
+.order-info .right {
+    width: 40%;
+    text-align: right;
+}
+
+.product-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    border: 1px solid var(--font-color-primary);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.product-container img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+    background-color: var(--background-color-primary);
+    border-radius: 5px;
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-info div {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.product-info .right {
+    text-align: right;
+}
+
+.status {
+    font-weight: bold;
+    color: var(--font-color-primary);
+}
+/* Scrollable container for the order list */
+.order-list-container {
+    max-height: 700px; /* Adjust as needed */
+    overflow-y: auto;
+    margin-top: 20px;
+    padding-right: 10px; /* Add some space for the scroll */
+    border: 1px solid var(--font-color-primary);
+    padding: 20px;
+    border-radius: 20px;
+}
+.status-buttons a button {
+    padding: 8px 16px;
+    border: 1px solid var(--font-color-primary);
+    border-radius: 5px;
+    background-color: var(--background-color-secondary);
+    color: var(--font-color-primary);
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.status-buttons a button.active {
+    background-color: var(--background-color-primary); 
+}
+
+
+.status.pending {
+    color: green; 
+}
+
+
+
+.status-buttons button {
+    color: green;
+}
+
+.status.pending,
+.status.to_receive,
+.status.received {
+    color: green;
+}
+
+.status.canceled {
+    color: red;
+}
+.status.rejected {
+    color: red;
+}
+
+.order-buttons button {
+    padding: 8px 16px;
+    border: 1px solid var(--font-color-primary);
+    border-radius: 5px;
+    background-color: var(--background-color-secondary);
+    color: var(--font-color-primary);
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+
+}

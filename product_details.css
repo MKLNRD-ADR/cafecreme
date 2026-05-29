@@ -1,0 +1,127 @@
+.product-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    height: 80vh;
+    margin: 140px 300px;
+    position: relative;
+    background-color: var(--background-color-primary);
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+    border-radius: 10%;
+    gap: 100px;
+    
+}
+
+.product-image {
+    width: 400px;
+    margin-right: 20px;
+}
+
+.product-image img {
+    border-radius: 8px;
+    width: 400px;
+    height: 400px;
+    background-color: var(--background-color-secondary);
+    border-radius: 200px;
+}
+
+.product-info {
+    width: 40%;
+}
+
+.product-info h1 {
+    font-size: 28px;
+    color: var(--font-color-primary);
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--font-color-primary);
+    margin-bottom: 20px;
+}
+
+.product-info button,select {
+    padding: 10px 20px;
+    background-color: var(--background-color-primary);
+    color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.product-info button:hover {
+    background-color: var(--background-color-primary);
+    color: white;
+}
+
+
+/* Quantity Input */
+.quantity {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.quantity input {
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+    margin: 0 10px;
+    background-color: var(--background-color-primary);
+}
+
+.quantity button {
+    font-size: 18px;
+    background-color: var(--background-color-primary);
+    border: 1px solid var(--font-color-primary);
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.quantity button:hover {
+    background-color: var(--background-color-secondary);
+}
+
+/* Total Price */
+.total-price {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Buy Now and Add to Cart Buttons */
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.close-btn {
+position: absolute;
+top: 3rem;
+right: 3rem;
+font-size: 2rem;
+cursor: pointer;
+color: var(--font-color-primary);
+transition: 0.3s ease;
+}
+
+.close-btn:hover {
+color: #ff0000; /* Change color on hover for a better effect */
+}
+
+
+.addon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 10px; /* Space between grid items */
+}
+
+.addon-grid label {
+    display: flex;
+    align-items: center;
+}

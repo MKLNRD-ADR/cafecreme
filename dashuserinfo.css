@@ -1,0 +1,237 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary); 
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; /* Slightly wider */
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; /* Increased padding */
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Larger gap */
+}
+
+nav .logo-image img {
+    width: 50px; /* Larger logo */
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px; /* Larger font size */
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+/* Profile Section in Sidebar */
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; /* Larger profile image */
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+button {
+    padding: 10px 15px;
+    background-color: var(--background-color-secondary);
+    color:var(--font-color-primary);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    border: #391e10 1px solid;
+    transition: 0.3s;
+}
+button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+.profile-name {
+    font-size: 18px; /* Larger font size */
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Navigation Menu Styling */
+.menu-items {
+    margin-top: 50px; /* Increased margin */
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; /* Larger height */
+    text-decoration: none;
+    gap: 20px; /* Increased gap */
+    padding: 10px 0; /* More padding */
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; /* More rounded corners */
+    padding-left: 15px; /* Larger padding */
+}
+
+.dashboard {
+    margin-left: 260px; /* Adjusted margin for wider sidebar */
+    padding: 30px; /* Increased padding */
+}
+
+/* Profile Information Section */
+.profile-info-container {
+    padding: 30px; /* Increased padding */
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px; /* Larger title */
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+
+/* Search Form Styling */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input[type="text"] {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid var(--font-color-primary);
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: var(--background-color-secondary);
+}
+
+form button {
+    padding: 10px 15px;
+    background-color: var(--background-color-secondary);
+    color:var(--font-color-primary);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    border: #391e10 1px solid;
+}
+
+form button:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid var(--font-color-primary);
+}
+
+table th {
+    background-color: var(--background-color-primary);
+    color:var(--font-color-primary);
+    font-weight: 600;
+}
+
+table td img {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+/* Icon in Search Bar */
+form button i {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.search {
+    margin-top: 80px;
+}
+input {
+    padding: 10px 15px;
+    background-color: var(--background-color-secondary);
+    color:var(--font-color-primary);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    border: #391e10 1px solid;
+}
+.reports {
+    display: flex;
+    justify-content: space-between;
+}
+.reports input {
+    background-color: var(--font-color-primary);
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid var(--font-color-primary);
+    transition: 0.3s;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.reports input:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+
+}

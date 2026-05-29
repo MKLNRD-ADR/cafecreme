@@ -1,0 +1,286 @@
+/* Resetting default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: var(--font-color-primary); /* Set primary font color globally */
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color-secondary);
+}
+
+/* Sidebar Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px; /* Slightly wider */
+    background-color: var(--background-color-primary);
+    padding: 15px 20px; /* Increased padding */
+    border-right: 1px solid var(--font-color-primary);
+}
+
+nav .logo-name {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Larger gap */
+}
+
+nav .logo-image img {
+    width: 50px; /* Larger logo */
+    border-radius: 50%;
+}
+
+nav .logo_name {
+    font-size: 24px; /* Larger font size */
+    font-weight: 600;
+    color: var(--font-color-primary);
+}
+
+/* Profile Section in Sidebar */
+.profile {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--font-color-primary);
+}
+
+.profile-image {
+    width: 110px; /* Larger profile image */
+    height: 110px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--font-color-primary);
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 18px; /* Larger font size */
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Navigation Menu Styling */
+.menu-items {
+    margin-top: 50px; /* Increased margin */
+}
+
+.menu-items li {
+    list-style: none;
+}
+
+.menu-items li a {
+    display: flex;
+    align-items: center;
+    height: 55px; /* Larger height */
+    text-decoration: none;
+    gap: 20px; /* Increased gap */
+    padding: 10px 0; /* More padding */
+}
+
+.menu-items li a:hover {
+    background-color: var(--background-color-secondary);
+    border-radius: 10px; /* More rounded corners */
+    padding-left: 15px; /* Larger padding */
+}
+
+.dashboard {
+    margin-left: 260px; 
+    padding: 30px; 
+}
+
+/* Profile Information Section */
+.profile-info-container {
+    padding: 30px; /* Increased padding */
+    background-color: var(--background-color-secondary);
+    border-radius: 12px; 
+    width: 75%; 
+    margin: 0 auto;
+}
+
+.profile-info-container h2 {
+    text-align: center;
+    color: var(--font-color-primary);
+    font-size: 26px; /* Larger title */
+    margin-bottom: 15px;
+}
+
+.profile-info-container hr {
+    border: none;
+    border-top: 2px solid var(--font-color-primary);
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: var(--background-color-primary);
+    color: var(--font-color-primary);
+}
+tr:nth-child(even) {
+    background-color: var(--background-color-secondary);
+}
+.empty-message {
+    text-align: center;
+    font-size: 1.2em;
+    color: #999;
+}
+/* Search Bar Styling */
+.search-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.search-container button {
+    padding: 5px 10px;
+}
+.search-container input {
+    padding: 8px;
+    width: 200px;
+    height: 40px;
+    border: 1px solid var(--font-color-primary);
+    border-radius: 4px;
+    background-color: var(--background-color-secondary);
+}
+
+/* Scrollable Container Styling */
+.table-container {
+    border-radius: 20px;
+    max-height: 600px; /* Adjust this height as needed */
+    overflow-y: auto;
+    overflow-x: auto;
+    
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.tops {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tops button {
+    padding: 10px 20px;
+    background-color: var(--background-color-secondary);
+    border: 1px solid var(--font-color-primary);
+    margin: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.tops button:hover {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.reports {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.reports input {
+    background-color: var(--background-color-secondary);
+    
+
+}
+.reports input:hover {
+    box-shadow: 0px 15px 36px rgba(0, 0, 0, .15);
+
+}
+.fileter input {
+    padding: 10px 20px;
+    background-color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    margin: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    color: white;
+
+}
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be adjusted to fit your design */
+    max-width: 400px;
+    position: relative;
+}
+
+/* The Close Button */
+.close {
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.fileter {
+    align-items: center;
+    gap: 10px;
+}
+.fileter select {
+    padding: 10px 20px;
+    background-color: var(--background-color-secondary);
+}
+.modal input {
+    background-color: var(--background-color-secondary);
+    color: black;
+}
+.modal button {
+    padding: 10px 20px;
+    background-color: var(--font-color-primary);
+    border: 1px solid var(--font-color-primary);
+    margin: 10px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    color: white;
+}
